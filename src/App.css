@@ -1,0 +1,15 @@
+/* Cuadrícula de 2 columnas */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+/* Todas las imágenes del mismo tamaño */
+.square-card-image {
+  width: 100%;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}

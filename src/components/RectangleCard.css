@@ -1,0 +1,11 @@
+.rectangle-card {
+  padding: 0 24px 24px;
+}
+
+/* Imagen ancha: 5 de ancho por cada 2 de alto */
+.rectangle-card-image {
+  width: 100%;
+  aspect-ratio: 5 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+}
